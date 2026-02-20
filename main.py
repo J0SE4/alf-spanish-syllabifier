@@ -1,5 +1,6 @@
 from silabador import silabador
 from entonar import entonacion
+import sys
 
 
 def run_demo(word: str) -> None:
@@ -11,4 +12,5 @@ def run_demo(word: str) -> None:
 
 
 if __name__ == "__main__":
-    run_demo("murcielago")
+    word = sys.argv[1] if len(sys.argv) > 1 else "murciélago"
+    run_demo(word)

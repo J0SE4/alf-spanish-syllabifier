@@ -31,7 +31,6 @@ def entonacion(lista_silabas):
             if res and not detectado:
                 if  res.group('R1'):
                     posicion = res.start()
-                    silaba = normalize(silaba)
                     silaba = silaba[:posicion] + silaba[posicion].upper() + silaba[posicion+1:]
                     detectado = True
                 elif res.group('R2') and silaba == lista_silabas[-1]:

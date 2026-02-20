@@ -14,11 +14,15 @@ Proyecto académico en Python para separación silábica y estimación de sílab
 ## Ejecución
 ```bash
 python main.py
+# o con palabra personalizada
+python main.py murciélago
 ```
 
 ## Ejemplo
-Entrada: `murcielago`
+Entrada: `murciélago`
 Salida esperada (aprox): sílabas + vocal tónica marcada en mayúscula.
+
+Nota: si se pasa una palabra sin tilde explícita, el módulo aplica reglas generales de acentuación.
 
 ## Nota
 Uso académico/educativo.
